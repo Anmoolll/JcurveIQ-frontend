@@ -27,3 +27,6 @@ npm run dev
 2. Improve timestamp display in tool rows by storing per-result timestamps in derived state, not only call timestamps.
 3. Add optional "output history" and richer task lifecycle analytics for analyst QA workflows.
 4. Add polish for very large runs (virtualized task rendering, sticky section anchors, filter/search).
+---
+
+This project was authered by Anmol Agarwal with help of AI agent Claude with Cursor IDE
